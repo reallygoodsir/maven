@@ -1,0 +1,18 @@
+d:\apache-maven-3.9.9
+
+c:\Users\User\.m2\ - local repository
+central repository
+remote repository
+pov.xml vs settings.xml
+
+mvn -version
+mvn archetype:generate
+mvn dependency:tree
+
+
+transitive dependency
+dependency scopes (compile, provided, runtime, test, system)
+Dependency mediation and conflict resolution ( exclusions )
+Maven lifecycle phases: validate, compile, test, package, install, deploy
+plugin
+plugin execution phase vs goal
